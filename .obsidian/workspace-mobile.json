@@ -11,10 +11,14 @@
             "id": "d933767be4bb709c",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "Graph view"
+              "type": "markdown",
+              "state": {
+                "file": "ULT OSINT COLLECTION.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "ULT OSINT COLLECTION"
             }
           }
         ]
@@ -169,19 +173,35 @@
       "bases:Create new base": false
     }
   },
-  "active": "d933767be4bb709c",
+  "active": "e2d7ccc4e6b2b102",
   "lastOpenFiles": [
-    "notes/2026/11/nanobot-ultra-lightweight-open-source-ai-agent-1938586768.md",
-    "notes/2026/11/makeuseof-perplexity-computer-wants-200-a-month-i-built-the--1936789053.md",
-    "notes/2026/11/holyarrs-one-app-instead-of-sonarr-radarr-and-the-rest-1939057930.md",
-    "README.md",
-    "notes/2026/11/boat-dashboard-1938876049.md",
-    "notes/2026/11/topoteretes-cognee-cognee-is-the-open-source-ai-memory-platf-1939167676.md",
     "screenshots/1939057930.jpg",
+    "!usrbinenv bash.md",
+    "2026-12-12.md",
+    "How to find rare files online.md",
+    "ai-coder-landing.html.md",
+    "ULT OSINT COLLECTION.md",
+    "chat-Mnemosyne-1782732999155.md",
+    "BlogPortfolio Post Drafts.md",
+    "MCP Wipe — Recovered Server Cheatsheet.md",
+    "jonathan_wagner_resume 2.md",
+    "jonathan_wagner_resume.md",
+    "Let me pull up the self-hosting steps and walk you through them. Here's the deal native local hosting is Mac and Windows only, so on Linux you install the runtime directly — Bun, then bun install -g vellum, then vellum hatch, which walks you.md",
+    "Verdict the host-side control plane is solid and well tested. The audit overstates the worker isolation and execution layer, which is the part that justifies ONMA existing, and it reads more like marketing than an audit. A fair status is “ho.md",
+    "I reviewed the current main, the new docsPROJECT_AUDIT_AND_REVIEW.md, the recent implementation commits, the core hoststoreIPCexecutorDockerprovidersecurity paths, the Obsidian plugin, and the testrunbook documentation. I also sanity-checked t 2.md",
+    "Independent review of 2.md",
+    "How to Build a Hermes Agent Mission Control Dashboard 3.0 (Manage a Fleet of AI Agents) 2.md",
+    "RESULTS-make-it-rain-fixes.md",
+    "Codebase Review — make-it-rain (analysis only, no files modified).md",
+    "Second-pass verification — rechecked every claim with fresh evidence.md",
+    "MiR-Oct-Review.md is written at the repo root (272 lines, ~19 KB) and confirmed well-formed balanced code fences, clean heading hierarchy, and it shows as an untracked new file alongside the pre-existing RESULTS-make-it-rain-fixes.md..md",
+    "Deliverable.md",
+    "How to Build a Hermes Agent Mission Control Dashboard 3.0 (Manage a Fleet of AI Agents).md",
+    "Independent review of.md",
+    "I reviewed the current main, the new docsPROJECT_AUDIT_AND_REVIEW.md, the recent implementation commits, the core hoststoreIPCexecutorDockerprovidersecurity paths, the Obsidian plugin, and the testrunbook documentation. I also sanity-checked t.md",
+    "NEXORA-README-KomputerMechanic.md",
+    "Habitex.org Funding Sources Report.md",
     "screenshots/1938876049.jpg",
-    "screenshots/1939167676.jpg",
-    "notes/2026/11/characters-pixellab-1937912233.md",
-    "notes/2026/11/1-bit-pixel-icons-by-nikoichu-1938168728.md",
-    "notes/2026/11/1-bit-colored-pack-by-deadlyessence01-1938176578.md"
+    "screenshots/1939167676.jpg"
   ]
 }
